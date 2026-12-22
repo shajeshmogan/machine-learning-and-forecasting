@@ -30,13 +30,13 @@ I compared K-Means, Gaussian Mixture and hierarchical clustering using silhouett
 
 ## 4. Energy consumption forecasting
 
-I compared Seasonal Naive, Holt, Holt-Winters and SARIMA models using a time-ordered train, validation and test split, then forecast 60 months ahead.
+I compared Seasonal Naive, Holt, Holt-Winters and SARIMA models using a time-ordered train, validation and test split, then forecast 60 months ahead. Final models were chosen on the validation set.
 
 | Series | Model | Test error (MAPE) |
 | --- | --- | --- |
 | Electricity | Holt-Winters | **2.6%** |
-| Gas | Holt-Winters | 11.4% |
-| Water | Holt | 18.5% |
+| Gas | Holt-Winters | 11.9% |
+| Water | Holt | 18.4% |
 
 Electricity has a clear yearly pattern, so it forecasts well. Water has no stable pattern, and the model only captures its overall level.
 
